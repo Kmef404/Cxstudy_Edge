@@ -1,0 +1,1 @@
+javascript:document.head.insertAdjacentHTML('beforeend', '<style>.analysisDiv,#rightHeight,.mark_answer span.colorDeep,.mark_score,.infoHead,a.aiAssistant{display:none!important}.fanyaMarking_left{width:100%!important}</style>');
